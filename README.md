@@ -61,3 +61,16 @@ A task or increment moves to **Done** only when all of these checkable items are
 
 3. **What will your Scrum Master do if a task is stuck in In Progress for too long?**
    Matthew will check in with the assigned member directly to find out what is blocking the work. If the blocker is technical, he will pair that member with another developer or split the issue into smaller steps. If it still puts the sprint goal at risk, the team will adjust priorities during our next check-in.
+
+---
+
+## Planning Reflection
+
+1. **Which estimate is your team least sure about, and why?**
+   We are least sure about `#17` (Photo upload: Reporter can attach a compressed photo to a report) because none of us have built client-side image compression with free-tier storage limits in production before. Extra work like MIME validation, resize performance, and storage quotas could easily push the effort higher once coding starts. We plan to run a small upload spike first before committing photo uploads to a sprint deadline.
+
+2. **Which risk in your register worries you most, and what will its owner do this sprint?**
+   Risk #1 (exposure of personal data such as student IDs, contact details, or unblurred ID photos under RA 10173) worries us most because even one public leak harms real students during a campus pilot. As the risk owner, Christian will build the RA 10173 privacy notice (`#19`) in Sprint 1 and review every pull request that renders item or claim data. He will also enforce automated tests to confirm that public pages and API responses strip all private contact fields.
+
+3. **If Sprint 1 falls behind, what will your team cut or change first?**
+   If Sprint 1 falls behind mid-sprint, we will move `#16` (standalone item detail polish) or secondary search refinements back to the Product Backlog first while protecting the core reporting, browsing, claim submission, and RA 10173 notice flow. We will keep our Definition of Done intact (peer review, passing tests, and zero PII leaks) instead of shipping rushed or untested code on the final night.
