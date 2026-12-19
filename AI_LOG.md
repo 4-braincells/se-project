@@ -31,6 +31,17 @@
 
 ---
 
+## Entry 3 — Week 3 / Part 7 AI Estimate Comparison (Dec 19, 2026)
+
+- **Tool:** Antigravity (Gemini)
+- **What we asked:** Used the exact Lab 3 Part 7 Step A prompt by pasting the titles and descriptions of 11 Foundit backlog items (`#11`, `#12`, `#14` as the 2-point reference, `#15`, `#16`, `#17`, `#18`, `#19`, `#20`, `#21`, and `#23`) without sharing our team's Planning Poker votes, asking for Fibonacci story-point estimates (`1, 2, 3, 5, 8, 13, 21`) and one reason for each.
+- **What it gave us:** Independent story-point estimates for all 10 non-reference items (`#11=3`, `#12=1`, `#15=2`, `#16=2`, `#17=5`, `#18=3`, `#19=1`, `#20=3`, `#21=5`, `#23=3`) with one-sentence technical rationales.
+- **What was wrong or missing:** AI underestimated `#20` Staff login (`3` vs our `5`) because it assumed familiar auth scaffolding rather than a four-student team building role-based route guards for the first time, and it underestimated `#12` (`1` vs `2`) and `#15` (`2` vs `3`) by overlooking feed badge/test work and date-range validation edge cases. It also overestimated `#21` (`5` vs `3`) by counting workflow pieces we had already separated into `#18` and `#20`.
+- **How we checked it:** Compared every AI estimate side by side against our live Planning Poker results, `SPRINT1.md` capacity (`15` points), `README.md` Planning Reflection, and the GitHub Project Board `Estimate` column, then analyzed the three largest gaps.
+- **What we changed:** Documented the full Planning Poker log, the 11-item AI comparison table, and the three biggest gaps in `ESTIMATES.md`. Kept our Sprint 1 estimates unchanged (`15` points) and noted AI's valid atomic-update check for `#21` when it enters Sprint 2.
+
+---
+
 ## Team Reflection
 
 Using AI tools during Sprint 0 helped our team draft initial Markdown templates for `README.md`, `PROCESS.md`, and `AI_LOG.md` faster and organize our first two backlog ideas (**Foundit** and **LineUp**) without starting from a blank page. However, the generated drafts included generic placeholder names, leftover template references, and exaggerated enterprise assumptions (like 100,000-user scaling or PCI-DSS payment audits) that did not match our actual four-student scope or course schedule. We still had to manually review every file against the Week 2 checklist, confirm collaborator invitations, check every risk against RA 10173 and campus constraints, and verify our GitHub issue labels and 5-column Project Board (`Backlog`, `To Do`, `In Progress`, `Review`, `Done`) ourselves. Going into Sprint 1, **4-braincells** will keep applying the **"Ask, Check, Own"** rule by treating AI output as a starting draft, verifying every change with peer reviews and automated tests, and taking full responsibility for what we merge into `main`.
